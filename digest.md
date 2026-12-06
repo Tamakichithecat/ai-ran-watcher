@@ -1,65 +1,56 @@
-# 📡 AI RAN Digest — 2026-12-06
+# 📡 AI RAN Digest — 2026-12-07
 
-収集日時: 2026-12-06 07:16 JST | 新規記事: 6件
-🔴標準化:0　📄論文:0　🏢企業:6　🇯🇵国内:0　📰海外:0
+収集日時: 2026-12-07 07:16 JST | 新規記事: 5件
+🔴標準化:1　📄論文:0　🏢企業:2　🇯🇵国内:0　📰海外:2
 
-※ RAW 1件（2026-12-05 12:12収集）に補完5件を追加。前日号からの新顔はBell/NokiaとSoftBank/Samsungの2件で、他は前日号でも扱った話題です。過去7日以内と確認できる標準化・論文・国内メディアの重要な新規記事は、今回の検索では見つかりませんでした。
+※ RAW 1件（2026-12-06 11:51収集）に補完4件を追加。Nokia/NVIDIA/T-Mobileの公式リリースは前日号で掲載済みのため再掲せず、新たな数値や評価を含む業界メディア記事を追加しました。
 
 ## 🔴 標準化動向（3GPP / O-RAN / AI RAN Alliance / ITU / ETSI）
 
-該当記事なし
+・ **SA#114 and RAN#114 preview: Boston gets the 6G decisions the working groups could not make**
+   3GPP Explorer | https://3gpp-explorer.com/articles/sa-114-ran-114-boston-6g-preview/
+   • 12/7〜11にボストンで3GPP TSG RAN#114・SA#114・CT#114が開催。WGで合意できなかった6G関連の論点をPlenaryで決着させる回
+   • RAN#114の焦点は6Gのマイグレーション方式。SA（MRSS使用）以外にOption 1のsplit bearerを認めるか否かを判断予定
+   • SA#114では6Gアーキテクチャで「AIエージェントを基本接続機能（登録・モビリティ・セッション管理）から切り離す」議長案を審議。各社の意見は割れている
+   • AI/ML in RAN関連では、Huaweiがtwo-sided AI/MLユースケースをRel-21以降に先送りする提案（RP-262555）。Rel-21のWI承認は2027年3月の予定
 
 ## 📄 論文・技術文書（IEEE Xplore等）
 
-該当記事なし
+（過去7日以内に公開された主要論文は該当なし）
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
-🔺 **Bell and Nokia bring AI-powered network technology to Bell's commercial 5G network**
-   企業名🏢：Bell Canada / Nokia
-   BCE Newsroom | https://www.bce.ca/news-and-media/newsroom?article=bell-and-nokia-bring-ai-powered-network-technology-to-bells-commercial-5g-network
-   • 12/2発表。トロントでBellの商用コアと商用SIMを使い、AI-RANによる5G通話（速度測定・音声・映像）に成功
-   • NokiaのAI-RANソフトをNVIDIA Aerial RAN Computer上で実行し、基盤にはRed Hat OpenShiftを使用
-   • 次の段階で、AI-for-RANアルゴリズムとAIワークロードをRAN機能と併せて試験する予定
-
-🔺 **How SoftBank Corp. and Samsung Electronics Are Collaborating to Advance Network Operations Through AI Agents with SoftBank's Large Telecom Model**
-   企業名🏢：SoftBank / Samsung
-   SoftBank News | https://www.softbank.jp/en/sbnews/entry/20261202_01
-   • 12/2公開。通信業界向け基盤モデルLTM（Large Telecom Model）とAIエージェントの共同研究を紹介
-   • エージェント同士がネットワーク状況・要求・評価結果をやり取りし、設定の課題を解決する仕組み
-   • 大規模スタジアムイベント時の輻輳を想定して実証。自律型ネットワークの実現を目指す
-
-🔺 **Ericsson and Orange Spain advance AI in RAN with successful live network trial in Spain**
-   企業名🏢：Ericsson / Orange Spain
-   Ericsson Press Release | https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain
-   • 12/3発表。7月にマドリードの商用5G SA網で、AI-native Scheduler for Link Adaptationを試験
-   • 下りスループットが20%超、周波数利用効率が10%向上
-   • 既存のEricsson RAN設備にソフトウェアで導入でき、新しいハードは不要
-
-🔺 **Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile（公式リリース）**
+🔺 **Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile - AiThority**
    企業名🏢：Nokia / NVIDIA / T-Mobile
-   GlobeNewswire | https://www.globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html
-   • 12/1発表。LAのスポーツ施設で、AI-RAN基盤上にPhysical AIアプリを稼働
-   • 映像解析で駐車場の占有状況・車両数・安全アラートを提供。顔認識は使わず、データは現地に保持
-   • ロボットの認識処理をネットワークエッジで実行し、応答はクラウド実行の2倍速いと説明
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzNzOVo1MWN1SUZJVDFaUFJLbGl1ODdmZ3drMmJXWFlZbXNQZ2lmMlRyekVvcURhbHRTbnhDZjFVUWNOUGtqR2FXOXA4c3l1T3Z4THZ6dFZWWDRNNV91cmNPYzQ1eW9ya1JhMENXbDNPZlEzaTBFY2Z3X0Z4Tk42OFFkZ3lHY2ZLc1pScVlwb3h1MnJTSjNQeTVfNXVVcXRSdUk2MGtIeG9LTWZienAwX0w1VjlxLUlvN3FHbHBvZkhnNDNK?oc=5
+   • Nokia・NVIDIA・T-Mobileが、ロサンゼルスのスタジアム（Dignity Health Sports Park）で商用網上のAI-RANによるPhysical AIアプリを検証
+   • RAN処理とAI推論を同じGPU基盤（NVIDIA Aerial RAN Computer）で同時に実行し、映像解析とロボット制御をエッジで処理
+   • AiThorityがNokiaの公式発表を転載した記事
 
-・ **Nokia, NVIDIA and T-Mobile validate AI-RAN for real-world Physical AI applications - Intelligent CIO**
-   企業名🏢：Nokia / NVIDIA / T-Mobile
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVDBqLVFGbnJXVVhUMFRkR0xvQW5IRU1GWjU3c1ZQZEhhajFoMVpSczJjaU5ybTVFVUhkbTJGVmNsTm9HNGl3VzRhdEdWcVEtYUdQbVZZQkt1THEzY3RIMnh2ek9SRjR3eXFtUWk4SUxSanZPaF8xT0dCaENoSW50VjhJaE9OamYtakpjc0h1dmU3MzFEb1lleXhZNkUtOHhaYjdjazU1OTFLTFZkY0d0N0xGT0RUSHdCa2k0bkNYVnpRQ0l2NFc1MzJkb0l6aW4xcXNRWg?oc=5
-   • 上記の公式発表を扱った業界メディア記事（RAW収録分）
-   • AI-RANを通信とエッジAIアプリの共用基盤にする実証という位置づけ。詳細は公式リリースを参照
-
-🔺 **Altera and WNC unveil FPGA-based massive MIMO radio for AI-RAN and 6G research with NVIDIA**
-   企業名🏢：Altera / WNC
-   IoT Now | https://iot-now.com/2026/12/03/159640-altera-wnc-fpga-massive-mimo-radio-ai-ran-6g-nvidia
-   • Agilex 7 FPGAを使う32T32RのMassive MIMO O-RUを発表。AI-RAN・6G研究向け
-   • O-RAN split 7.2でNVIDIA AI AerialのDUソフトと接続し、3GPP Release 18に対応
-   • ISACやAIビームフォーミングなどの研究を想定。提供開始は2027年前半の予定
+🔺 **NVIDIA Advances Wireless Networks as Platforms for Physical AI**
+   企業名🏢：NVIDIA
+   NVIDIA Blog | https://blogs.nvidia.com/blog/wireless-networks-physical-ai/
+   • GTC Washington, D.C.（12/1）で「NVIDIA Aerial Sense」を発表。5G（将来は6G）の無線信号からセンシング情報を抽出し、専用レーダーなしで物体の検知・追跡・測位を行うオープンソース群
+   • 移動目標検出のAI手法「Neural MTI」により、非アクセラレーション方式比で検知精度最大1.4倍と試算
+   • Booz Allenが政府系10拠点で共有AI-RANを試験。DeepSigはOCUDU向けdApps、Unikieはジャミング検知を開発
+   • Northeastern大学の6Gテストベッド「Colosseum 2.0」ではGB300 NVL72とAerial RAN Computerを採用予定
 
 ## 🇯🇵 日本語メディア
 
-該当記事なし
+（過去7日以内に公開された主要記事は該当なし）
 
 ## 📰 業界・一般メディア（英語）
 
-該当記事なし
+・ **T-Mobile connects talking robots in latest AI-RAN test with Nokia and Nvidia**
+   メディア名📰：Light Reading（Michelle Donegan）
+   Light Reading | https://www.lightreading.com/ai-machine-learning/t-mobile-connects-talking-robots-in-latest-ai-ran-test-with-nokia-and-nvidia
+   • スタジアム駐車場のCOW（Cell on Wheels）でプライベート5Gを構築し、1台のNVIDIA GPU基盤上でRANソフトと2つのAIアプリを共存させた
+   • ロボットはNVIDIA CosmosとNemotron音声モデルでファンと会話・クイズを実施
+   • Omdiaのアナリストは「あくまでデモだが印象的」と評価。会場は2028年LA五輪の会場でもあり、T-Mobileの6G戦略の一環
+
+・ **AI-RAN gives mobile operators something they haven't had in years: a new product to sell**
+   メディア名📰：Network World（Zeus Kerravala）
+   Network World | https://www.networkworld.com/article/4256481/ai-ran-gives-mobile-operators-something-they-havent-had-in-years-a-new-product-to-sell.html
+   • Serve Roboticsの画像認識の遅延は、AI-RAN上で276 ms、クラウドDCで502 ms（精度は同等）
+   • RANと同じアクセラレーテッドHWでAIワークロードを動かすことで、通信事業者が接続以外の新商品を売れる可能性を指摘
+   • 一方で、エッジGPUの電力・冷却・コストの課題や、MEC時代の失敗を繰り返さないための顧客接点確保を課題として挙げている
