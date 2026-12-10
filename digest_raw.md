@@ -1,70 +1,60 @@
-# 📡 AI RAN Digest — 2026-12-09
+# 📡 AI RAN Digest — 2026-12-10
 
-収集日時: 2026-12-09 15:15 JST | 新規記事: 16件
-🔴標準化:0　📄論文:0　🏢企業:16　🇯🇵国内:0　📰海外:0
+収集日時: 2026-12-10 19:03 JST | 新規記事: 13件
+🔴標準化:0　📄論文:0　🏢企業:12　🇯🇵国内:0　📰海外:1
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
-🔺 **South Korea and Nvidia agree open AI-RAN research hub at Yonsei University - CASRAI**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMijgFBVV95cUxNdXJVMjRqWFZuUUJmY2tnR1hvczJtRnEwOTV2WGIzd01xSDB1V1NwOTBuY1RLT0NMOTFhQlBKOWd2OGdrSzJ6Zlg3NHl1YXh4UVNLeThyN3l3cGZrRDZ4U25Wc2lhSHQxeWRhd3FhVVhQVzdGV1hERExaeDcyUjNqN1dvWmw3RzNIMF9ibWxn?oc=5
-   South Korea and Nvidia agree open AI-RAN research hub at Yonsei University&nbsp;&nbsp;CASRAI
+🔺 **Samsung has found AI-RAN use for Nvidia – but not like Nokia's - Light Reading**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnRpVGNxb2ExMTB5Mkpabkhhb2w5bDRlYmh1d0JmVTRpcDJ0emhsOW4zN1BhMjItY0QtdWp3aWw2dERrZE14UWZBeEcwaVJ5allzZVV5WFlreWxoam40WkgyWmQtbFBGdUdXd09kYnZTcFRNcDVEMHhUZk5ic2lhaDUzaVBpOF9hT0RzNVpvblVsVGZ5eTBZ?oc=5
+   Samsung has found AI-RAN use for Nvidia – but not like Nokia's&nbsp;&nbsp;Light Reading
 
-🔺 **Nvidia to equip open AI-RAN research hub at Yonsei under South Korea deal - Crypto Briefing**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMickFVX3lxTE94akkxNmJ0SVlkWkY0WmJFaEFFTEZ4VGxTQUVGdjJaVVN1cDg5RzhSQVJUSXgydUxydkJBUFloU1doWUtvN2NIb29wOFRRUnkwbUFsdnE4VDVDcnJhOHJjaUwwSzVwRnBNZmhPMnVQbnR1dw?oc=5
-   Nvidia to equip open AI-RAN research hub at Yonsei under South Korea deal&nbsp;&nbsp;Crypto Briefing
+🔺 **Nvidia to supply Korea’s AI-RAN research hub under non-binding MOU - RCR Wireless**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMifEFVX3lxTE44SFg3bURjNzRnZ2dUZ2Q1M1MtaEhLaUZ3blNkOVc4azBicm56RXBKUFpBX2hJY0RqSnlkTjE1R3BUR0YtVFplMTl3eWN3RE9pTHlZNENMSXNuVlpSVlY2czVGQ0dIbHg5YzJDWHhJaTdjVDZXYVd1M2Z4N1M?oc=5
+   Nvidia to supply Korea’s AI-RAN research hub under non-binding MOU&nbsp;&nbsp;RCR Wireless
 
-🔺 **Nokia Oyj (HLSE:NOKIA) Completes First AI RAN 5G Call - Yahoo Finance**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnhQOVZUcURDQ241LWFCZGN2YkxBdXpvUTd5ZEtfTzg0NmdCTmlwclJYYkI3dmotckRxaW83WTVTbkNxVzRXZWhxQU1sYTdSN2tremlyWUVzMDNua2NDRjJDZE9IemhmZVhHWnhQLVdsQ2dyUVFGdHlvbmFqd3VDWk1ia0JEZTJ0VWlTRXFPdkRpZEs5UHN4VGln?oc=5
-   Nokia Oyj (HLSE:NOKIA) Completes First AI RAN 5G Call&nbsp;&nbsp;Yahoo Finance
+🔺 **EcoPower Source Inc. Advances Commercialization of AI-RAN for Mission-Critical Infrastructure at NVIDIA GTC - IndyStar**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbURTaXB1VUo0X1k0QWU3UENzUHNwYlJ4R1JWeEdyQ1RpbWlfYUdOU2ZxVHRCbnNXTzdzQ3ZOMXlFcGN3bW9WQ0RDMmM1c0tMTmZfRm9xaVE5NjdEeXZDbDRwUDFmQW5QSFFxYVo0UXZZZnRrd3F4Mnhqa1V1akxNRjBWTXBEd3FQZlJzbUlEM2dPYXd6VmFaaUFWMzN5YUQyV3pJSWEwd19KbWc5TWlYZEVGZHY5aVRETUxfRVRQdXJScGN4VDFPZTdiajMwOTZUQTB2T1JKU2RLN240RmVpaFhrbTN2RWZDeGw1S1NTN2w?oc=5
+   EcoPower Source Inc. Advances Commercialization of AI-RAN for Mission-Critical Infrastructure at NVIDIA GTC&nbsp;&nbsp;IndyStar
 
-🔺 **South Korea and Nvidia to establish AI-RAN research hub at Yonsei University - Telecompaper**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWXd3SUVaOUpsWDlDT0VKSGtDZUNPNHM1MlZ1bGJXczVwOVpDM21fbHlHNGgyQnhwbmo0WmEtYzBwb0I4ODB0ODdSRW9PNkpISjVlSElGaGVZVU5hMkVTSXpzRFFjNzRQOGdTaTdOWUtndl9DU29LTGxvb1pIaG02X0VCSzNSSFhBOXFtMV9HSUhaMk9TLTB3MVZfeUx2QzJYbHdKVkNKOVQ4NGZ4eTFRbDdIRkRlTlBDNVk4?oc=5
-   South Korea and Nvidia to establish AI-RAN research hub at Yonsei University&nbsp;&nbsp;Telecompaper
+🔺 **NVIDIA to Equip Yonsei 6G AI-RAN Hub, 500 Sites by 2030 - shattered.io**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHBUYUNvcUl2SmpxQ3Aza1BTMXJoNldFaHNZRERJREhfa2JaV0dGRTFpbGw3TXRQWjlqbXFMVHlDUWdjU1QtRDBkZGRYZlNGY2dIbjNjVGJDN0Z2Z1lKel94UE5IOE1DbFFmcWRfX0xXaThialkzVEhXVzV0MTlWTXRyV0o1Vkp4SjN3TTNKb2M4Y2w4TWlueQ?oc=5
+   NVIDIA to Equip Yonsei 6G AI-RAN Hub, 500 Sites by 2030&nbsp;&nbsp;shattered.io
 
-🔺 **Nvidia to equip open AI-RAN research hub at Yonsei under South Korea government deal - digitimes**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEs4czA0bTFaN1hLTWI3aWNETk5ZVXN5ODRaOUVlejR1UmlabEhCampHYVc3S3JwXzNjbTBCbWpCbmVDY2RNZy1iaWZoRjhMbjM5RTBsQk1CNTlwSlhTY0pMUnJjN2M2UTJyY24tY2RIVVc2X0xDTXRfa1ZIUFpObWpzTFU3al85cFNsbFJ1eXphcGhVTmlSeEp0dWk?oc=5
-   Nvidia to equip open AI-RAN research hub at Yonsei under South Korea government deal&nbsp;&nbsp;digitimes
+🔺 **Nokia Teams With Nvidia, SK Telecom on 5G Digital Twin, Targeting AI-RAN and 6G - BigGo Finance**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMidkFVX3lxTFBVYkEtMTdCb09IaWVoY21xNFZFUXduZUx6STU1S1Q5dl8zVWxkRkR3VThoR2VyTXVMV1JYdDlXekwzcDRDQ2c1MFBUQkhDRXZ5LWlmVlNFSEdSaE05cmhhdklveUFvWk1GTzRqVlFuQ0ZFSEZxNkE?oc=5
+   Nokia Teams With Nvidia, SK Telecom on 5G Digital Twin, Targeting AI-RAN and 6G&nbsp;&nbsp;BigGo Finance
 
-🔺 **Korea Partners with Nvidia to Build 6G AI-RAN Research and Development Hub - Businesskorea**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMidEFVX3lxTE9lUFAzQ0VWaW9vRTkwT3JDdFhOVE1xRFU4WWpDdEZMR3VMN0RHVV9xN1FEdDRrd0hkV2otMWpmdHdIRFVXMFNIQU5SUlplZER6WHJSZ3NoajNhYnNNUnVvWUdhRXN3Vm9LanVGOUsxb25aZk5U?oc=5
-   Korea Partners with Nvidia to Build 6G AI-RAN Research and Development Hub&nbsp;&nbsp;Businesskorea
+🔺 **Nokia teams up with SK Telecom, NVIDIA on AI-RAN and 6G development - Communications Today**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1hyUjlWb2ZxSWVDQm9GdjljVHJlRC0wMXFFRVczdVhSdm05anNNRzg1eUpfdVFUQlJwQlNLS1p3MVJxdGFKbU1GbFdvZW0zQ0x5TzhwbmlkNTRHeFFUUzR5amE3N0xyd2ZCbXhEc0xsZnNKNHNMdnhMckJYWDUwSlAxZ29hM3YxemNYOWN3bDFhQXhOOWNsRnN0WmpkdzM5MzJSUWpKVkw?oc=5
+   Nokia teams up with SK Telecom, NVIDIA on AI-RAN and 6G development&nbsp;&nbsp;Communications Today
 
-🔺 **Yonsei to build AI-RAN research hub with Nvidia support - Korea JoongAng Daily**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHJIQl9UY2lJMk1JWV9abW9ZX09Zb2h5SVpTS1FFbVYzSjRyWGpWUkU2OG1xX2dHSUFtalVQV0puWnlnSU50bW9OY2wtU0g4R1liZWhmMlNVQkd1Q0ktSzQ4V2d1QzRRVG0ydWtsVWZFRDZTNUtyY3dTUFNTNTg2ZmZSdEN6SjBxdmg4TktUSk4xVnpHSl9hX3lLUk5wX2FMaVRBODhxZw?oc=5
-   Yonsei to build AI-RAN research hub with Nvidia support&nbsp;&nbsp;Korea JoongAng Daily
+🔺 **Nokia, Nvidia, SK Telecom explore digital twins for AI-RAN - Mobile Europe**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMid0FVX3lxTE1idjg5X3RSc2FnT2xRZlpFTHFEamxRTTJhbWRGVllmYTFfVmdiQkJWNkxBYXMzQkFMc0NCeVdnejJUN0Q4cGxLRU5rSGkxYU5LRVJELVRhdE01c3F2TDJpRk5jdF90V2p5Zjc4MkluX3lhLVY0NTdB?oc=5
+   Nokia, Nvidia, SK Telecom explore digital twins for AI-RAN&nbsp;&nbsp;Mobile Europe
+
+🔺 **Samsung Tests AI RAN at 2 Industrial Sites With Robots - shattered.io**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMihwFBVV95cUxQZUJ2UGhPYXBsOVA1aUdEdkdUVHAwcl9UUV91eTVxaEtNMlR3T2FTdHROOW8ySFRXdmU1VXFTSHdzcXhXb1BUdkZCQ29YX3E3REx6TnZ2emZyRm4tLXA2dzBONWVrVUQtTFdXTV9NUGd1NUdqcnpFV1BPNDJUWkR6SnlyMS14M28?oc=5
+   Samsung Tests AI RAN at 2 Industrial Sites With Robots&nbsp;&nbsp;shattered.io
 
 🔺 **Nokia, SK Telecom and Nvidia partner on digital twins for AI-RAN and 6G - Chosunbiz**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTRXNDhNUFd4ZktUenE3WDlRanNwRGI3M1BLT29xVWpkME5zdzNIN3A3RFNHSGdBeWVVRi1OVGRwenFHc2FvSFdjQ0NxNmIyRTdxb3JGQnpoR3dqbEZoZVZPY2dveVZJSS0zSDY2S3UwYjBySHo4UlhUaWRfWFRGSUpfV3h1Wk4tZ3luN2xR0gGOAUFVX3lxTE9hNFc0OE1QV3hmS1R6cTdYOVFqc3BEYjczUEtPb3FVamQwTnN3M0g3cDdEU0dIZ0F5ZVVGLU5UZHB6cUdzYW9IV2NDQ3E2YjJFN3FvckZCemhHd2psRmhlVk9jZ295VklJLTNINjZLdTBiMHJIejhSWFRpZF9YVEZJSl9XeHVaTi1neW43bFE?oc=5
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiekFVX3lxTE5Sbmxwa1gtUWFMVkR4X0ZJRjRvNWlwZkZKcTVNVDhid0hZaVotZ2VhRmdxWFVLUVNaSm0tbVdDdWk0OEhidW1MQ0dER0tJY2gxbzd1NVJReHduOXZqUGdrQnZack5KdDhTSG1ySHVYdFJhZm1kX1E3UF9B0gGOAUFVX3lxTE9hNFc0OE1QV3hmS1R6cTdYOVFqc3BEYjczUEtPb3FVamQwTnN3M0g3cDdEU0dIZ0F5ZVVGLU5UZHB6cUdzYW9IV2NDQ3E2YjJFN3FvckZCemhHd2psRmhlVk9jZ295VklJLTNINjZLdTBiMHJIejhSWFRpZF9YVEZJSl9XeHVaTi1neW43bFE?oc=5
    Nokia, SK Telecom and Nvidia partner on digital twins for AI-RAN and 6G&nbsp;&nbsp;Chosunbiz
 
-🔺 **Govt., Nvidia join hands to establish AI-RAN research and testing hub in S. Korea - The Korea Herald**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zbi1iUGhXVWJ5Nkp0SFRSdm1hVXVUUVZEOUNQZ2tKaExPeWhObWgzc1dDWEZ6Vjk4VGhLUlVCWXhxek1pZExRY2wtSVJocGQzWGtldkZoaw?oc=5
-   Govt., Nvidia join hands to establish AI-RAN research and testing hub in S. Korea&nbsp;&nbsp;The Korea Herald
+🔺 **KT and Nokia use 5G AI-RAN to detect and track drones in urban environments - The Mobile Network**
+   T-Mobile — AI RAN (Google News) | https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2EzdVNJc01rZjJJWjM0RUV2Z0JRNHRFcmM2ZjFpdFRmVGFaeVk2MDZvdVhWMDcxM3V5NUNOSUxXZ3NIMEVheGRGeU9RNlZsNDBBVVNPYm5JSEMxS3NlWk12bGtCYjQ2a3pSbTAxU1dTbVdMc2lwbHFJbDh3T1p2NVcwdW40ZExKUFA2YzBmWllrVUVKSEJZR0l3M1BmeDU0WWhtZjZSeFROLWphbldKMUd3UHZjdw?oc=5
+   KT and Nokia use 5G AI-RAN to detect and track drones in urban environments&nbsp;&nbsp;The Mobile Network
 
-🔺 **Nokia to work with SKT, Nvidia on AI-RAN using digital twin - 디지털투데이**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEc4VVpFZkJvNWYyMmFlYlpBclVhaDlQX3pSM3ZadGp4WnJWLVdGNllkV2gyamFKb29sSW05dGlqUjZLVDZienRoZTNuYkt0Y21PUmd6RUJBbko1WEFaQTlvWUt3V1F0WVN6SnVIRFlXTFN4dkVXT21rU2NidTNhdVN4R3JJR0FRZGhKMEYyc25tclNOMnlGbTA4YnZ4VGljME40?oc=5
-   Nokia to work with SKT, Nvidia on AI-RAN using digital twin&nbsp;&nbsp;디지털투데이
+🔺 **Samsung Deploys AI RAN Networks at Korean Industrial Sites to Support Physical AI & AI-Native 6G - The Fast Mode**
+   T-Mobile — AI RAN (Google News) | https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVdlNnQ5eU1zV1R0MUoycnZVdzJRcnNWNURxV2lYQUViVkZRZ0Q0X2lCOW9EanVQajFOUzgzc3Vfc195Y0VMMGdzcHN1UUtrZm82UHZPdTFFTTdZY0xYOUliZ3pTcUhGektxM1EtRlY3TW1XdDd6WDJQazFXU0g4MjJFX2lOdlhsYTJ6Z090Mk4wQS1vcnVZd0JwWHFoRXpQX1huR184V3FFc0JsYU9TUUhPZTJlamlVSnQ0QWs1VVVOd1k5TU0wdl9NS0VacHpHVjM4VVlJc3F5X3lxbElKT3lrdw?oc=5
+   Samsung Deploys AI RAN Networks at Korean Industrial Sites to Support Physical AI & AI-Native 6G&nbsp;&nbsp;The Fast Mode
 
-🔺 **Nvidia to Build 6G AI-RAN Open Hub at Yonsei University in South Korea, Donating Research Equipment - BigGo Finance**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMidkFVX3lxTE5XckdZUEZ3bjlQR0s5QWs5bi1QZENVMjFSOTRKa09SZ2NBLVFrc1hoQ3M4d25jY1ZkRWhZOEp1S2RRdTVIRDJvdjVlRTBqNTNFdmJFMmdDcnhEQWcxckUtNFdZUmVsSGNjSklvZHFDNDdCQlNNQkE?oc=5
-   Nvidia to Build 6G AI-RAN Open Hub at Yonsei University in South Korea, Donating Research Equipment&nbsp;&nbsp;BigGo Finance
+🔺 **ロボットの通信は「上り」が7割に ソフトバンクが描く「フィジカルAI」時代の通信戦略、AI-RANは年度内に商用化へ - ロボスタ**
+   SoftBank — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DSXNDRlM5OHBKYl9QbGYxQ05hZktvUzA1ZnBKaHMwYnhRS00yeEhBbmFqUXZpSUcwVnlPanFLS3dyMWRId0pBZldnVnlYR184WlIwVmdXcTltN1NLV1VFYmRDWEs?oc=5
+   ロボットの通信は「上り」が7割に ソフトバンクが描く「フィジカルAI」時代の通信戦略、AI-RANは年度内に商用化へ&nbsp;&nbsp;ロボスタ
 
-🔺 **LG Uplus advances AI-RAN and robotics push as it showcases 6G technologies - Telecompaper**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVV92MFlCQWV1QXZuUmVMRGNzQ0lnaDQ0Ml9RcGxxQXdiVTVQWnFsXzVLOW5rY2pJNW1JNElCTDA3dmhFbmdaN1BEUGx6M2NiT3NlbDctc1B6QUlza3dvRnFyamp6dG5sMjZjWV9qVVV3c1NGY1pjMFJONUlNOEZXYjljNVNFdDFrNjczU3dMdGZtOGhZczNBT0VSSktZTTJMSjBoNWFkb1p4dklzWjBZUUNpZlNVNGdK?oc=5
-   LG Uplus advances AI-RAN and robotics push as it showcases 6G technologies&nbsp;&nbsp;Telecompaper
+## 📰 業界・一般メディア（英語）
 
-🔺 **6G to be era of AI-RAN, expanding new business opportunities - 디지털투데이**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiqAFBVV95cUxPei1fVXhydnAzRG1lLTBuaWR5VllFbFRfMGVKQktabG5ndEVXV2I3dnFkOUFKVUZua3Btam4zaW5ERWMzVWwwWkdvNF93TU1OOVNpLXN0dDBkcDFOVnplY094dFo3eEMtZG5vZlhkRkNmWEtWSjJnbTlfYXNTMmpWcDdWd05rNzVNWjR5TFRoMlZOczl6RVZ2NXR5RUpyNmRPNUxCSXJybHk?oc=5
-   6G to be era of AI-RAN, expanding new business opportunities&nbsp;&nbsp;디지털투데이
-
-🔺 **SK Telecom showcases AI-RAN and physical AI tech at 6G event - Telecompaper**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWowekFwS29VWk5NVkxteU1GQm5MRjZ1eWFteUxIc2VBZjhaX25MVWRkaS1RXzdEVGgzX3F3TnhTdUhRN3ZDdC0wLW1VRHdDck5veWxNU3kyTzFoSU1uTDExMlVnSHVFU0x2bFU3ZUZ5YmNKMWoxT2U1WUd5aDVqdy1KQ0lVSzctaVZMRWE5eVNoTks1NHphUlQwU3d6b3cxdDRDRkdn?oc=5
-   SK Telecom showcases AI-RAN and physical AI tech at 6G event&nbsp;&nbsp;Telecompaper
-
-🔺 **Korea and Nvidia sign AI-RAN cooperation deal, plan research hub - Chosunbiz**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiekFVX3lxTFBaSFJqNmRJRzN3dEZXWUdmQWRfVjQ0OTNMUGlkay1zUFJMSVRibmdjU00yLWtocklMTFpnTGZlaDZrVF9jckxSU1R3a2ZwLWFKRVRHQXAwMzU5cE9yaVBtNE1EbUVsTDlsYjdfYmM0TkxPbTlJX3pPbC1B0gGOAUFVX3lxTE1udG1ZTFhQendzU29fOXEzU0Y2WWE5VmZmY1lKR0FLN0t6eHZkTVVUcGtEcFEyVlRkd1UtN1FyRUF5bUJJaXAtV1RuTWtDeXZpWTNOOVJ6eFM0cEZNeGtKcXZCaW5yYlQ5RTdtWDFySUNfRUY1N1hxc0ZQUUJ3T2hiVk1MR3ROQk4wSlVXUXc?oc=5
-   Korea and Nvidia sign AI-RAN cooperation deal, plan research hub&nbsp;&nbsp;Chosunbiz
-
-🔺 **Nvidia will equip a 6G AI-RAN research hub at Yonsei under a Korea deal - MLQ.ai**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMilwFBVV95cUxQU0xManFYNmFfeTFsVTVGdTI1c2RJYUItWG4xc05jaXhxMVhWOHJPbHU4V2F1V2tRRVkzSi1nU0FLSXdER3BQU3pJOFlOOEozTTktNnVsZnBIcXZBRTQ5NU9VWWxKV29yNlVyek5iZDlFSFRyR3kwM011bFl6eWR4SUgyQzlBQ24tVUhDQV83dVdkYzlKLXRN?oc=5
-   Nvidia will equip a 6G AI-RAN research hub at Yonsei under a Korea deal&nbsp;&nbsp;MLQ.ai
+🔺 **Samsung has found AI-RAN use for Nvidia – but not like Nokia's**
+   Light Reading | https://www.lightreading.com/5g/samsung-has-found-ai-ran-use-for-nvidia-but-not-like-nokia-s
+   Nvidia's chips could play a role in supporting Samsung's more advanced RAN algorithms and already feature in its research activities.
