@@ -1,62 +1,46 @@
-# 📡 AI RAN Digest — 2026-12-20
+# 📡 AI RAN Digest — 2026-12-21
 
-収集日時: 2026-12-20 07:16 JST | 新規記事: 7件
-🔴標準化:1　📄論文:1　🏢企業:1　🇯🇵国内:1　📰海外:3
+収集日時: 2026-12-21 07:15 JST | 新規記事: 4件
+🔴標準化:0　📄論文:1　🏢企業:1　🇯🇵国内:2　📰海外:0
 
 ## 🔴 標準化動向（3GPP / O-RAN / AI RAN Alliance / ITU / ETSI）
 
-🔺 **3GPP SA #114 agrees a way forward for the 6G core**
-   6G Futures (Guy Daniels) | https://6gfutures.substack.com/p/3gpp-sa-114-agrees-a-way-forward
-   • 12/16掲載。12/8〜11のTSG SA#114（ボストン）で、SA2が11月期限までに一本化できなかった6Gコアアーキテクチャについて、議長提案の「way forward」が修正のうえ承認された
-   • 「6GコアはAIなしでも動作すること」を前提とし、AIのオプション利用可否の判断は2027年3月のSA#115へ持ち越し
-   • ユーザーインテント処理は単一機能に集約。4G→6G移行時のIPアドレス維持も決定。xAMF/xUPFを6G RANからのC/U-plane入口とする暫定合意も、根本部分の相違は残りRel-21の2027年3月日程には黄信号
+（本日の新規記事なし。TSG RAN#114・SA#114の結果および3GPP Highlights Issue 13は12/18〜12/20版Digestで既報）
 
 ## 📄 論文・技術文書（IEEE Xplore等）
 
-・ **Digital Twin for 5G AI-RAN: Sim-to-Real Gap Measurement and Optimization**
-   著者😎：Peihao Yan, Ruxin Lin, Qijun Wang, Huacheng Zeng
-   arXiv | https://arxiv.org/abs/2612.22701
-   • 12/14投稿、IEEE INFOCOM 2027採録。実運用5G O-RANとそのデジタルツイン（NVIDIA AODT）間のsim-to-realギャップを、電波伝搬からアプリ性能まで層別に体系的に測定した初の研究と主張
-   • 静止・移動UEの両シナリオで実測し、ツインの校正（最適化）手法を提案
-   • 校正済みツインで学習したスライシング方策をファインチューニングなしで実網へ移植し、eMBB満足率89.1%、mMTC成功率95.3%、URLLC遅延違反率3.1%を達成
+・ **Waveforms as an Operating System: A Signal-Channel Abstraction for AI-RAN**
+   著者😎：Hanju Yoo, Minjae Ko, Songkuk Kim, Chan-Byoung Chae, Robert W. Heath, Jr.
+   Yonsei Univ. / UC San Diego（プロジェクトページ） | https://kmsiapps.github.io/papers/waveforms-as-operating-system/
+   • 12/15にarXiv（eess.SP）公開、IEEE Wireless Communications掲載予定。I/Qシンボルを直接扱うAI-RANモデルはAWGN等の固定統計で学習されるが、実環境のチャネル・同期・等化・RF歪みは学習分布と一致しないと指摘
+   • 波形設計を「OS」に見立てた抽象化層を提案。拡散（spreading）・置換・位相ディザリングでAI側から見た誤差統計を不変化し、RF側の信号統計も整える
+   • 重い裾の入力ではシンボル混合によりDFT-s-OFDM比で低CCDF点のPAPRを約6dB改善。USRP X310の2×2 MIMO実機試験で、コーデック再学習なしにOFDM・DFT-s-OFDMより意味復元性能が向上
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
-🔺 **Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution**
-   企業名🏢：Samsung Electronics / KDDI
-   Samsung Newsroom | https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution
-   • 12/16発表の公式リリース。KDDIのAIネイティブOpen RANの国内展開をSamsungが支援する新たな5年間の戦略契約（関連報道は前日版Digestでも既報）
-   • Intel Xeon 6 SoC搭載の新ベースバンド「XDU100」を屋外向けに2027年から商用導入。KDDIがXDUの初採用事業者
-   • チャネル分類器・リンクアダプテーション・チャネル推定・MU-MIMOスケジューラ等のAI RAN機能で、初期フェーズに上り最大50%・下り30%のスループット向上を見込む
+🔺 **AIがAIを設計する通信エリア最適化技術を全国の通信網に導入**
+   企業名🏢：KDDI / KDDI総合研究所
+   KDDI News Room | https://newsroom.kddi.com/news/detail/kddi_nr-1276_4868.html
+   • 12/16発表。基地局パラメーターを自律最適化する「分散型AI（分散強化学習）」のモデル設計を自動化する独自Agentic AIを開発し、全国の商用網に導入
+   • 最適化対象の基地局設定と目標品質を入力するだけで、複数のサブエージェントが特徴量を選定・加工。別エージェントが商用網での取得可否や技術情報との整合を検証し、ハルシネーションを抑制
+   • 特徴量選定を含むモデル設計期間を約1カ月→約1週間（80%削減）。今後は品質基準の設定や最適化対象局の選定にも適用拡大予定
 
 ## 🇯🇵 日本語メディア
 
-・ **楽天シンフォニー、ベトナム国有通信グループとオープンRAN試験や経済圏構築で協業へ**
+🔺 **人混みや屋内でもつながる5Gへ――KDDIが通信品質への取り組みを説明、AI搭載基地局を2027年導入**
    メディア名📰：ケータイ Watch
-   ケータイ Watch | https://k-tai.watch.impress.co.jp/docs/news/2165061.html
-   • 楽天シンフォニーが12/15、ベトナム郵便電気通信グループ（VNPT）と通信事業変革に向けた協業の覚書（MoU）を締結
-   • オープンRANの試験導入に加え、クラウド、AIを活用したOSS、デジタル経済圏の構築などで協力
-   • 楽天のOpen RAN・クラウドネイティブ運用ノウハウを東南アジアの国営事業者へ展開する動き
+   ケータイ Watch | https://k-tai.watch.impress.co.jp/docs/news/2165343.html
+   • 12/16の説明会。5G基地局約13.1万局（2026年3月末）、5G SA基地局約12.5万局で人口カバー率90%超。全国平均レイテンシはNSA 23ms→SA 19ms、30ms超の割合は23%→9%に改善
+   • 2027年にIntel CPU搭載のサムスン製AI搭載基地局を世界初導入。端末ごとの電波状態を推定して無線リソースを効率配分。Sub6 2波＋3.5GHz帯対応の小型局「WideBand-MMU」も主要駅等へ
+   • 分散型AIで混雑時の上り速度60%向上、AIエージェントでモデル設計期間80%削減、量子技術による干渉最適化で低速通信の発生頻度約80%減少と紹介
+
+・ **ソフトバンクのAI-RANから電力・海底ケーブルまで？4領域で分けるべき「構想」と「導入条件」とは？**
+   メディア名📰：DXマガジン
+   DXマガジン（Google News経由） | https://news.google.com/rss/articles/CBMiVEFVX3lxTE14MGtSZ0kxZHF0WW15ekpUV3N3M2pSWHNjanlUVldCeUtTaVZpbHRfSHhFd3hQc29JLTVXWV9YR2NmWjcxa1hXa0dnRTBOSjRHZTlXaw?oc=5
+   • 12/15発表の「AI INNOVENDOR」でソフトバンクが掲げた4領域（AI-RAN／AIクラウド・プラットフォーム／太陽光・蓄電池や海底ケーブル等のAIデータセンター・イネーブラーズ／コネクテッド・フィジカルワールド）を整理する解説記事
+   • 見出しのとおり、各領域を「構想段階」と「導入に必要な条件」に分けて読むべきと論じる内容（本文は取得制限により未確認、見出しと関連発表からの要約）
+   • AI-RAN領域ではAITRAS（2026年度中商用化予定）とLarge Telecom Modelが外販の柱。具体的な提供時期・価格は未公表のまま（AI INNOVENDOR自体は12/18・12/19版Digestで既報）
 
 ## 📰 業界・一般メディア（英語）
 
-・ **Opinion: AI-RAN must prove itself in 2027**
-   メディア名📰：Fierce Network
-   Fierce Wireless | https://www.fierce-network.com/wireless/opinion-ai-ran-must-prove-itself-2027
-   • 12/18掲載、GSMA IntelligenceのPeter Jarich氏による論説。商用網の一部にでもAI-RANを導入済みの事業者は2割未満で、試験は多いが商用の勢いは限定的
-   • 事業者の優先度は自律運用（82%）・省エネ（51%）が上位で、RANをAI計算資源として収益化する用途は20%。まずOPEX削減が最初の商用実証になると指摘
-   • 最大の障壁は製品成熟度不足（62%）。6G計画前にスループット・コスト・信頼性・電力効率で既存方式と同等以上を示す必要があり、RANとAI双方の人材育成や社内の責任部署の明確化も課題
-
-・ **Can AT&T's Open RAN Milestone Boost Its Wireless Network Performance? - The Globe and Mail**
-   メディア名📰：The Globe and Mail（Zacks配信）
-   The Globe and Mail | https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXVCdjlELW02ckpXTTdUSFhiV2VneDFySXFLUGJmYVBJQ1JmT1VTQTB6UWR6aWYzZVVnM2NlQjBPYUZISldCLUt3ZE1VSlZKU2ZjM1VkYTcyZXgzR3BlUVJNNzVTVmQ1TFpaTnZfUklBdzR4M2VncVdhUXU5LU41LTFJRzZRcC15M0RMVnc1eDltVlJFQmhtRWt6eWU1X0h3VWRnUFgzRkt0RzJGRXJ5Qm5Fajh0NTZmcExFbkIyYlNQd0pOVWZKRGFuVTRTaWY2aElHVmRJRU9BbnpRVmY5bTZXcEZ3dw?oc=5
-   • AT&Tの無線トラフィック70%がOpen RAN対応基盤へ移行した節目を投資家向けに解説（同一Zacks記事の別転載は前日版Digestで既報）
-   • EricssonとAI活用のRAN自動化アプリ（rApp等）を展開し、網性能とスループット改善を図る
-   • Open RAN・Cloud RAN・自動化をAIアプリや6Gへの布石と位置づけ、Verizon・T-Mobileとの競争を論点とする
-
-・ **The week in AI-native telco (5-11 Dec 2026)**
-   メディア名📰：TelecomTV
-   TelecomTV | https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-5-11-dec-2026-56872/
-   • 12/14掲載の週次まとめ。仁川の「6G Vision Fest 2026」を中心に、KT・SK Telecom・LG U+・Samsungなど韓国勢の動きが目立った週
-   • SK Telecomの商用5G網の一部を仮想再現したデジタルツインで、AIネイティブ無線網の開発・試験を支援する取り組みを紹介
-   • LG U+のCEOは6G時代のクリティカル通信確保に自律ネットワークが不可欠と講演
+（本日の新規記事なし。週内の主要英語記事はAI-RAN論説〈Fierce〉、AT&T Open RAN、TelecomTV週次まとめ等を12/18〜12/20版Digestで既報）
