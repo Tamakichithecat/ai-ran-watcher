@@ -1,10 +1,10 @@
-# 📡 AI RAN Digest — 2026-12-20
+# 📡 AI RAN Digest — 2026-12-21
 
-収集日時: 2026-12-20 09:15 JST | 新規記事: 1件
+収集日時: 2026-12-21 09:49 JST | 新規記事: 1件
 🔴標準化:0　📄論文:0　🏢企業:1　🇯🇵国内:0　📰海外:0
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
-🔺 **ソフトバンクのAI-RANから電力・海底ケーブルまで？4領域で分けるべき「構想」と「導入条件」とは？ - DXマガジン**
-   SoftBank — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiVEFVX3lxTE14MGtSZ0kxZHF0WW15ekpUV3N3M2pSWHNjanlUVldCeUtTaVZpbHRfSHhFd3hQc29JLTVXWV9YR2NmWjcxa1hXa0dnRTBOSjRHZTlXaw?oc=5
-   ソフトバンクのAI-RANから電力・海底ケーブルまで？4領域で分けるべき「構想」と「導入条件」とは？&nbsp;&nbsp;DXマガジン
+🔺 **Can AT&T's Open RAN Milestone Boost Its Wireless Network Performance? - Yahoo Finance**
+   T-Mobile — AI RAN (Google News) | https://news.google.com/rss/articles/CBMikgFBVV95cUxPMTlic1kyZ1NTejAza05peC1wWkhzZzVBZWw1M2xjSW5GbC1sTUhSSlYxbWFfS2YzZnFtbTFLN1J1ZVhwYlRuWmo0V19veFdFVnZXQnRuUEw4QklVV1oyT1VicndFTkJULXZyQnMyTlVHSmtfWkJYajB0VzcxaUkxeFh0MUluWFEwYjNOallJZENrUQ?oc=5
+   Can AT&amp;T's Open RAN Milestone Boost Its Wireless Network Performance?&nbsp;&nbsp;Yahoo Finance
