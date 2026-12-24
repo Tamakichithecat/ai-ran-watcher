@@ -1,85 +1,69 @@
-# 📡 AI RAN Digest — 2026-12-24
+# 📡 AI RAN Digest — 2026-12-25
 
-収集日時: 2026-12-24 07:17 JST | 新規記事: 10件
-🔴標準化:1　📄論文:1　🏢企業:4　🇯🇵国内:1　📰海外:3
+収集日時: 2026-12-25 07:16 JST | 新規記事: 7件
+🔴標準化:0　📄論文:3　🏢企業:0　🇯🇵国内:2　📰海外:2
 
 ## 🔴 標準化動向（3GPP / O-RAN / AI RAN Alliance / ITU / ETSI）
 
-🔺 **3GPP Boston Plenaries (TSG #114): 6G RAN Progress & Guardrails for 6G Core Network Architecture**
-   IEEE ComSoc Technology Blog | https://techblog.comsoc.org/2026/12/22/3gpp-boston-plenaries-tsg-114-6g-ran-progress-guardrails-for-6g-core-network-architecture/
-   • 12/22掲載。12/7〜11のTSG#114（RAN/SA/CT）を横断した解説記事（個別の結果は12/18〜12/23版で既報）
-   • 6Gコアの登録・モビリティ・セッション管理は、AIエージェント機能なしでも動作することが条件
-   • Rel-21ではコアNFとAIエージェント間のインターフェースを標準化しない。ユーザーの意図（インテント）は専用NASメッセージで伝達
+（本日の新規記事なし。12/7〜11の3GPP TSG#114関連は12/18〜12/24版で既報）
 
 ## 📄 論文・技術文書（IEEE Xplore等）
 
-・ **Resilience in 6G MIMO Beamforming Systems**
-   著者😎：Kwonyeol Park, Beomsoo Ko, Hyeongjun Park, Geonhee Lee, Byungseung Kim, Junil Choi
-   arXiv | https://arxiv.org/abs/2612.32276
-   • 12/19投稿（本文は未取得、公開要旨の抜粋に基づく）。6G MIMOビームフォーミングの耐障害性を扱う
-   • LSTMベースの学習手法「CQL-LSTM」により、端末速度120km/hまで下位10%点の周波数利用効率を高く維持（シミュレーション）
-   • アンテナ素子の一部が故障してもビーム品質を回復する自己修復手法と、O-RANアーキテクチャとの整合も議論
+・ **Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment**
+   著者😎：Seung-Woo Ko, Chang-Jun Yun, Jae-Min Hwang, Yunmo Yang, Jihong Park, Younggun Cho, Inwook Shim
+   arXiv | https://arxiv.org/abs/2612.39240
+   • 12/23投稿（検索で得た要旨等の抜粋に基づく）。複数ロボットの空間位置合わせをAI-RANで協調処理する枠組みを提案
+   • Transformerで位置合わせの成功見込みを予測し、不要な特徴点群の上り送信と照合処理を削減
+   • ロボット21台のシミュレーションで、全特徴点群を送信する方式より平均遅延を81%短縮し、精度は同等
+
+・ **Orchestration Is Not Enough: Rethinking Energy-Efficient Compute for RAN**
+   著者😎：Yihao Shen, Xiaoxiao Chen, Shan Cao, Zhiyuan Jiang, Sheng Zhou
+   arXiv | https://arxiv.org/abs/2612.38697
+   • 12/23投稿、ACM HotMobile 2027採録予定（検索で得た要旨等の抜粋に基づく）。vRAN/AI-RANの省電力化は、計算資源の割り当て最適化だけで足りるかを検証
+   • O-DU処理の評価ツール「QEF-Bench」では、遅延と電力の条件を満たす範囲はCPU単体で46.0%、GPU単体で65.5%
+   • CPUとGPUを理想的に使い分ければ処理期限は守れるが、消費電力は大きいまま。RAN向けのプログラマブルな計算基盤が必要と主張
+
+・ **Transformer-Based RL for Energy-Aware Joint Radio, Fronthaul and Cloud Resource Orchestration in O-RAN Cell-Free Massive MIMO Networks**
+   著者😎：Yunquan Chen, Irshad Ahmad Meer, Qichen Wang, Ozan Alp Topal, Cicek Cavdar
+   arXiv | https://arxiv.org/abs/2612.38847
+   • 12/23投稿（検索で得た要旨等の抜粋に基づく）。O-RAN上のセルフリーMassive MIMOで、無線・フロントホール・クラウドの電力を一括で抑える強化学習「EACTRL」を提案
+   • 構成ごとに個別学習する従来型と同程度の消費電力で、22構成の総学習時間を86.3%短縮。ただし高負荷時は周波数利用効率の目標達成率がわずかに低下
+   • 平均推論時間0.81秒の例を示し、Near-RT RICの制御周期（10ms〜1s）に収まるとする
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
-🔺 **Samsung and Intel bring AI-powered vRAN to commercial networks**
-   企業名🏢：Intel / Samsung
-   Intel Newsroom | https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html
-   • 12/22発表。SamsungのAI搭載vRANをIntel Xeon 6 SoCで動作させ、専用AIハードウェアなしでRAN処理とAIの推論・学習を同じサーバーで実行
-   • フィールド試験で平均下りスループットが約20%向上、見通し内セルの平均上りカバレッジが69%改善（Samsung社内分析。試験地や比較条件は非公表）
-   • 「商用対応済み」とするが、提供時期や導入事業者名の記載はなし
-
-🔺 **Ericsson and KDDI to boost 5G performance with AI-ready, world-first wideband Massive MIMO radio**
-   企業名🏢：Ericsson / KDDI
-   Ericsson | https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio
-   • 12/21発表。広帯域Massive MIMO無線機「AIR 3267」のKDDIへの納入を開始し、2027年第1四半期に商用導入
-   • 3.5/3.7/4.0GHz帯の計240MHzを1台に集約。最大600MHzの瞬時帯域幅に対応し、重量は13kg
-   • 3nm世代のEricsson Siliconにニューラルネットワークアクセラレータを内蔵し、今後のAI機能に備える
-
-🔺 **楽天モバイル、NEDO事業で7カ国の海外通信事業者とグローバル市場におけるOpen RAN導入モデルの有効性を実証しました**
-   企業名🏢：楽天モバイル / NEDO
-   NEDO | https://www.nedo.go.jp/news/press/AA5_101995.html
-   • 12/23発表。海外7カ国の通信事業者とOpen RANのField PoCを完了（AI機能への言及はなく、Open RAN関連として掲載）
-   • TDD/FDD対応の5G Sub6 NSA・SAなど3つの環境モデル間で、RANソフトウェアの約80%を共通化
-   • O-RAN ALLIANCE規定の検証項目の92.2%を自動化し、試験期間を数か月〜半年以上から数日に短縮
-
-・ **AIがAIを設計する。 ∼ auの通信品質改善の舞台裏 ∼**
-   企業名🏢：KDDI
-   KDDI Tech note | https://tech-note.kddi.com/n/n9767ebb42d39
-   • 12/23掲載。12/16発表の「分散型AI」設計自動化（12/21版で既報）の技術解説
-   • 3GPP仕様書の参照関係から、基地局パラメーター・無線機能・仕様書の節をつなぐ知識グラフを構築し、LLMの探索精度を補う
-   • 複数の選定エージェントの投票と検証エージェントの確認で特徴量を決定し、モデル設計期間を80%削減
+（本日の新規記事なし。Samsung×Intel、Ericsson×KDDI、楽天モバイル×NEDOの発表は12/24版で既報）
 
 ## 🇯🇵 日本語メディア
 
-・ **AI-RANの現在地　ソフトバンク「AITRAS」は2026年度内に商用へ**
+🔺 **AI-RANの現在地　ソフトバンク「AITRAS」は2026年度内に商用へ**
    メディア名📰：BUSINESS NETWORK
    BUSINESS NETWORK | https://businessnetwork.jp/article/39106/
-   • 12/24掲載の連載記事（全3ページ中、1ページ目に基づく要約）。NVIDIA製GPU上でRANとエッジAIを動かす「AITRAS」を、2026年度内に自社開発のRANソフトウェアで商用網へ導入する計画
-   • 2027年にはNokiaの「anyRAN」をAITRAS上で動かし、「MantaRay」と連携させる商用網トライアルを予定。接続はラボで確認済み
-   • 国際標準化には3〜5年かかるため、AI-RANアライアンスは設計指針（ブループリント）の共有で実装を加速する方針
+   • 12/24掲載（12/24版で既報、RAW収録のため再掲。会員限定の2ページ目以降は未確認）。「AITRAS」を2026年度内に自社開発のRANソフトウェアで商用網へ導入する計画
+   • NVIDIA製の汎用GPU上で基地局処理とAI推論を共通基盤化し、オーケストレーターで全体を制御。エッジAIデータセンターとしても利用可能
+   • 2026年2月にオーケストレーターの中核機能の一部をオープンソース化。2027年にはNokia「anyRAN」との商用網トライアルを予定
+
+・ **楽天モバイル、海外7カ国で「Open RAN」を実証　数カ月～半年以上かかる試験を数日に短縮**
+   メディア名📰：ケータイ Watch
+   ケータイ Watch | https://k-tai.watch.impress.co.jp/docs/news/2167270.html
+   • 12/23掲載。12/24版で既報のNEDO事業発表の報道（AI機能への言及はなく、Open RAN関連として掲載）
+   • 5G Sub6のNSA（TDD/FDD）とSAの3環境でRANソフトウェアの約80%を共通化し、O-RAN ALLIANCE規定の検証項目の92.2%を自動化
+   • 海外の現地環境を国内の試験設備で再現し、海外で起きた問題の原因究明を可能に
 
 ## 📰 業界・一般メディア（英語）
 
-・ **SoftBank Corp. CTO reveals AI transformation plans**
-   メディア名📰：TelecomTV
-   TelecomTV | https://www.telecomtv.com/content/ai/softbank-corp-cto-reveals-ai-transformation-plans-56914/
-   • 12/21掲載のSoftBank湧川CTOへの取材記事。AI-RANの広範な展開は、既存無線設備の減価償却が終わりに近づく2028〜2029年頃を想定
-   • 2027年にNokiaと商用網でフィールドトライアルを実施予定。GPUは現在、集中型データセンターでAIの推論・学習に活用
-   • 自社の運用データで学習した通信特化モデル（LTM）で、無線設定の最適化などの作業を約30分以下に短縮することを目指す
+・ **Taiwan Stocks Plunge Nearly 1,000 Points, Networking Sector Defies Trend with Limit-Up Gains! Jensen Huang's AI-RAN Push Opens New Upgrade Path for Taiwanese Manufacturers**
+   メディア名📰：BigGo Finance
+   BigGo Finance | https://finance.biggo.com/news/f644dc4c-e060-41df-912e-f516215f798f
+   • 12/23掲載の株式市況記事（RAWでは企業欄だが、公式発表ではないため本欄に分類）。台湾株の急落中にArray、Tailynなど通信機器株がストップ高
+   • アナリストの周氏は、NVIDIAのAI-RAN推進で基地局が分散型AI計算拠点になるとの期待が背景と説明
+   • ホワイトボックス機器、ブロードバンドゲートウェイ、無線APなどの台湾メーカーに需要が広がるとの見方。個別の受注を示すものではない
 
-・ **SK Telecom, Singtel Forge 6G Alliance for Autonomous Networks**
-   メディア名📰：Seoul Economic Daily
-   Seoul Economic Daily | https://en.sedaily.com/business/2026/12/23/sk-telecom-singtel-forge-6g-alliance-for-autonomous-networks
-   • 12/23掲載。SK TelecomとSingtelが共同で6Gホワイトペーパーを公開し、技術協力MOUを3年延長
-   • 2029年まで自律ネットワーク、セキュリティ、新サービスの3分野で協力。自律ネットワーク技術はSKTの試験網で実証予定
-   • 6Gの方向性としてAIによる自律化、通信・センシング統合、上り性能の強化を提示。AI-RANも6Gの中核技術の一つに挙げる
+・ **SK Telecom and Singtel Publish Joint 6G White Paper & Extend Partnership to 2029**
+   メディア名📰：IEEE ComSoc Technology Blog
+   IEEE ComSoc | https://techblog.comsoc.org/2026/12/23/sk-telecom-and-singtel-publish-joint-6g-white-paper-extend-partnership-to-2029/
+   • 12/23掲載。12/24版で既報の両社の6Gホワイトペーパーを解説（筆者は原文を入手できず、報道に基づく）
+   • 速度以外の6Gの優先課題に、上り性能、屋内カバレッジ、電力効率、耐障害性の4点を挙げる
+   • 設計の柱はAIネイティブ運用、通信・センシング統合、地上・衛星統合、セキュリティ。3GPP Rel-21は2027年3月にStage 1、2028年12月にStage 3を凍結予定
 
-・ **Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs**
-   メディア名📰：Fierce Network
-   Fierce Network | https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus
-   • 12/22掲載（12/23版で既報、本日のRAWにも収録のため再掲。RAWのGoogle News経由の同一記事は統合）
-   • IntelはXeon内蔵のvRAN Boost・AVX・AMXでAI-RANを処理でき、現時点でボトルネックはないと主張
-   • 一方、設備増強や更改の時期まで投資を先送りする事業者もあり、メモリーやサーバーの価格上昇も様子見の一因と説明
-
-（RAWの「Prime Intellect Says AI Ran a 1,024-GPU Training Cluster」〈The Defiant〉は、「AI Ran」が「AIが実行した」の意味で無線のAI-RANとは無関係のため除外）
+（RAWは2026-12-24 11:01 JST収集分。Google News経由のURLは、元記事を確認できたため直接URLに置き換え）
