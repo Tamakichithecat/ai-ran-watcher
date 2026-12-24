@@ -1,20 +1,20 @@
-# 📡 AI RAN Digest — 2026-12-23
+# 📡 AI RAN Digest — 2026-12-24
 
-収集日時: 2026-12-23 10:51 JST | 新規記事: 3件
-🔴標準化:0　📄論文:0　🏢企業:2　🇯🇵国内:0　📰海外:1
+収集日時: 2026-12-24 11:01 JST | 新規記事: 3件
+🔴標準化:0　📄論文:0　🏢企業:2　🇯🇵国内:1　📰海外:0
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
-🔺 **Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs - Fierce Network**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMingFBVV95cUxQYmlDTG9uTkVPejMxUDkyX2NiWGhzb2hadDJSRUkxcmhaZUtXRzZ6bGdOeVo5OEpEamVwZkw2eF8yME82X2FXeldJTmtOT3ZkaU5XV0VUdDBsZG5sZXZSZWNMVFU4ZTZrRjBsTzlSTld5YUdMOVprcXpKd1FJd1dXeWM3cXllUFFYb25BZUR2OFZpZlNRM3FpUnJjWlBjZw?oc=5
-   Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs&nbsp;&nbsp;Fierce Network
+🔺 **Taiwan Stocks Plunge Nearly 1,000 Points, Networking Sector Defies Trend with Limit-Up Gains! Jensen Huang's AI-RAN Push Opens New Upgrade Path for Taiwanese Manufacturers - BigGo Finance**
+   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMidkFVX3lxTE1pRVhGWFB6ZzdPbXhaZVNuRHcyZ0J6dnVhWFhNdmgyZ3dwdmZRQVQyVHJhR0JtS1R3bGx4b3EtNnM5TWlhZ3duUHBwTTJsSENWcWlic3VXVFZhZTlWUTl1bDhvQ3p6akswYmtTQmdRa04yOTRhQVE?oc=5
+   Taiwan Stocks Plunge Nearly 1,000 Points, Networking Sector Defies Trend with Limit-Up Gains! Jensen Huang's AI-RAN Push Opens New Upgrade Path for Taiwanese Ma
 
-🔺 **Prime Intellect Says AI Ran a 1,024-GPU Training Cluster - The Defiant**
-   NVIDIA — AI RAN (Google News) | https://news.google.com/rss/articles/CBMilAFBVV95cUxOSThVaUdVR2NINjc2Mm03d1k0NzdJYmpabjBJWlo1Wjg3RU9aZTU4cWxvaGV0REJRSzBVY3g2SE9wTWtWUDlTU0lPaHJCeUxsVVEwMjFYRExsMWtEQlhHc0cwRVZHcFhtN09yY21sejQxZzR1MVp5U1RkN1pFVHRTNXZFVDJkenhsODVTOXNwMEY1VHhQ?oc=5
-   Prime Intellect Says AI Ran a 1,024-GPU Training Cluster&nbsp;&nbsp;The Defiant
+🔺 **AI-RANの現在地 ソフトバンク「AITRAS」は2026年度内に商用へ - ビジネスネットワーク**
+   SoftBank — AI RAN (Google News) | https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4eENGYkh3dVpCbVhoZi0wX2szbEI3d3ltU21CMGFBTTRndHo0ZEZxbmJKMWxnXzdkTVpoRVR2cjNDYWFyVUdDX3E3dXRzRXJtN1VJ?oc=5
+   AI-RANの現在地 ソフトバンク「AITRAS」は2026年度内に商用へ&nbsp;&nbsp;ビジネスネットワーク
 
-## 📰 業界・一般メディア（英語）
+## 🇯🇵 日本語メディア
 
-🔺 **Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs**
-   Fierce Wireless | https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus
-   Intel says its Xeon CPUs can carry AI-RAN today, but can the vRAN leader hold off Nvidia and AMD?
+・ **楽天モバイル、海外7カ国で「Open RAN」を実証　数カ月～半年以上かかる試験を数日に短縮**
+   ケータイ Watch | https://k-tai.watch.impress.co.jp/docs/news/2167270.html
+   楽天モバイルは23日、海外7カ国の通信事業者と実施した「Open RAN」の実証実験を完了したと発表した。品質検証の試験期間を従来の数カ月～半年以上から数日に短縮したという。
