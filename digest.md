@@ -1,46 +1,48 @@
-# 📡 AI RAN Digest — 2026-12-26
+# 📡 AI RAN Digest — 2026-12-27
 
-収集日時: 2026-12-26 07:16 JST | 新規記事: 4件
-🔴標準化:1　📄論文:1　🏢企業:1　🇯🇵国内:1　📰海外:0
+収集日時: 2026-12-27 07:17 JST | 新規記事: 4件
+🔴標準化:0　📄論文:1　🏢企業:0　🇯🇵国内:1　📰海外:2
 
 ## 🔴 標準化動向（3GPP / O-RAN / AI RAN Alliance / ITU / ETSI）
 
-🔺 **Progress at Boston plenaries**
-   3GPP | https://www.3gpp.org/news-events/3gpp-news/boston-news3
-   • 12/21掲載の3GPP公式まとめ（TSG#114の結果は12/18〜12/24版でも報道ベースで既報）
-   • RAN#114は6G RANへの移行方式として、従来のMRSS（5Gとの周波数共有）に加え「Option 1」を承認。MRSSや6Gをすぐ展開できない場合に既存の5G NR設備を活用する狙い
-   • 周波数帯や展開構成をまたいで6G無線リソースを組み合わせる方法でも合意し、Rel-21の6G RAN作業項目に反映
-   • SAは、基本的な接続手順を新たなAI機能に依存させないことで合意。AIは網運用やサービス意図の処理を支援できる
+（本日の新規記事なし。3GPP TSG#114関連は12/18〜12/26版で既報）
 
 ## 📄 論文・技術文書（IEEE Xplore等）
 
-・ **Are You an Agent? MAC-Layer Detection of LLM-Agent Traffic with O-RAN dApps**
-   著者😎：Valerio Triolo, Emilio Paolini, Luca Valcarenghi
-   arXiv | https://arxiv.org/abs/2612.36490
-   • 12/22投稿（検索で得た要旨等の抜粋に基づく）。LLMエージェントの通信を、gNB内のO-RAN dAppがMAC PDU単位の送受信リズムから検出する手法を提案
-   • OpenAirInterfaceに独自のE3サービスモデルを実装。暗号化で中身が見えない通信も判別対象とし、専用のスケジューリングやスライシングへの応用を想定
-   • 30秒の観測窓、誤検知率5%の条件で、CNNの検出率は98.5%。背景トラフィックが最大の条件でも85.3%を維持
+・ **ruApps: Radio Unit Applications for RF-Edge Intelligence and Control in O-RAN**
+   著者😎：Azuka Chiejina, Xiaowen Tian, Kevin Chuang, Suresh Venkatesh, Vijay K. Shah
+   arXiv | https://arxiv.org/abs/2612.39874
+   • 12/23投稿（要旨等の抜粋に基づく）。rApp/xApp/dAppに続き、O-RUの管理された環境で動くアプリ「ruApp」の参照アーキテクチャを提案
+   • RF状態をRU内で処理し、省電力化、校正、センシング、Massive MIMO処理などに活用
+   • DPD（デジタルプリディストーション）の机上検討では、送信波形をRU外へ出すと1送信系統あたり約15.7Gbpsが必要。圧縮済み下り4ストリームの約6.85Gbpsを上回る
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
-🔺 **10 Ways T-Mobile Woke Up America in 2026**
-   企業名🏢：T-Mobile US
-   T-Mobile Newsroom | https://www.t-mobile.com/news/un-carrier/10-ways-t-mobile-woke-up-america-in-2026
-   • 12/23発表の年間総括（個別の成果は発表済みで、新規の技術発表ではない）。数値はいずれも同社公表値
-   • Ericssonとのニューヨーク市での実網試験では、AIビームフォーミングにより混雑時間帯の下り速度が約16%、周波数利用効率が12%向上
-   • 10月にNokia・NVIDIAと商用網で世界初とするAI-RAN通話に成功し、12月にはGPU搭載のAI-RANを一部の商用サイトに導入。サイト数の記載はなし
+（本日の新規記事なし）
 
 ## 🇯🇵 日本語メディア
 
-・ **「SKテレコムとNVIDIA、仮想空間で通信網の設計効率化」など5本**
-   メディア名📰：日経クロステック
-   日経クロステック | https://xtech.nikkei.com/atcl/nxt/column/18/02928/122100129/
-   • 12/7〜13に移動通信関連の企業・組織が発表したニュース5本のまとめ（本文は取得できず、RAWの紹介文に基づく）。AI-RANや6G上でのAIアプリ・モビリティーの動作検証、上り速度の向上策などを扱う
-   • 見出しの件に対応するとみられるNokiaの12/9発表では、SK Telecomの商用5G網の一部をNVIDIA Aerial Omniverse Digital Twin上に再現
-   • 同発表によると、受信信号強度（RSRP）は実測値と平均92%の精度で一致。現地での走行試験や導入リスクの削減を狙う（ https://www.nokia.com/newsroom/nokia-and-sk-telecom-collaborate-on-ran-digital-twin-using-nvidia-technology-to-advance-ai-native-networks/ ）
+・ **アップリンク強化の技術最前線　AI・フィジカルAIが変えるモバイル通信**
+   メディア名📰：BUSINESS NETWORK
+   BUSINESS NETWORK | https://businessnetwork.jp/article/39060/
+   • 12/23掲載。AI-RANの直接の解説ではなく、需要側の背景記事（KDDI・ソフトバンクの具体策は会員限定部分のため未確認）
+   • ソフトバンクの上り比率は2025年度に11%。2030年度に20%、2040年度に30%へ拡大すると同社は予測
+   • 要因はAIグラスやロボット等の映像送信。大容量化、安定性向上、低遅延化が課題
 
 ## 📰 業界・一般メディア（英語）
 
-（本日の新規記事なし。12/19〜12/26の検索で見つかった主な記事は12/20〜12/25版で既報）
+・ **China Mobile Starts 6G Factory Trial at TCL Plant in Wuhan**
+   メディア名📰：ShiftDelete.Net
+   ShiftDelete.Net | https://shiftdelete.net/en/china-mobile-6g-factory-trial-tcl-wuhan
+   • 12/20掲載（中国CCTVの報道に基づく）。China Mobileが武漢のTCL空調工場で、産業制御・物流・デジタルツイン向けの6G技術試験を開始
+   • 基地局の信号処理ユニットに計算資源を内蔵し、クラウドに接続せずAI推論を実行
+   • 工場の既存生産網は変更せずに実施。遅延や信頼性の実測値は未公表
 
-（RAWは2026-12-25 10:58 JST収集分で、12/26分の収集前に作成）
+・ **Current 6G Trajectory is Evolutionary, According to Dell'Oro Group**
+   メディア名📰：Dell'Oro Group（調査会社の発表）
+   Dell'Oro Group | https://www.delloro.com/newsroom/6g-ran-market-forecast-2035/
+   • 12/22発表。6G RANの年間売上は2035年に300億ドル近くへ達すると予測
+   • 累計売上予測は約5%下方修正。MRSS（周波数共有）の進展と、フィジカルAIの効果に対する期待の後退を反映
+   • 6.4〜8.4GHz帯が5GのCバンドに近い役割を担うと想定。AIは6G初期からRAN構成に不可欠な要素になるとの見方
+
+（RAWは2026-12-26 10:54 JST収集分で0件、12/27分の収集前に作成。掲載4件はすべてWeb検索による追加で、いずれも12/20〜12/23公開）
