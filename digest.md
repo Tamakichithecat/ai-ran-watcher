@@ -1,7 +1,7 @@
-# 📡 AI RAN Digest — 2026-12-27
+# 📡 AI RAN Digest — 2026-12-28
 
-収集日時: 2026-12-27 07:17 JST | 新規記事: 4件
-🔴標準化:0　📄論文:1　🏢企業:0　🇯🇵国内:1　📰海外:2
+収集日時: 2026-12-28 07:17 JST | 新規記事: 4件
+🔴標準化:0　📄論文:1　🏢企業:0　🇯🇵国内:0　📰海外:3
 
 ## 🔴 標準化動向（3GPP / O-RAN / AI RAN Alliance / ITU / ETSI）
 
@@ -9,12 +9,12 @@
 
 ## 📄 論文・技術文書（IEEE Xplore等）
 
-・ **ruApps: Radio Unit Applications for RF-Edge Intelligence and Control in O-RAN**
-   著者😎：Azuka Chiejina, Xiaowen Tian, Kevin Chuang, Suresh Venkatesh, Vijay K. Shah
-   arXiv | https://arxiv.org/abs/2612.39874
-   • 12/23投稿（要旨等の抜粋に基づく）。rApp/xApp/dAppに続き、O-RUの管理された環境で動くアプリ「ruApp」の参照アーキテクチャを提案
-   • RF状態をRU内で処理し、省電力化、校正、センシング、Massive MIMO処理などに活用
-   • DPD（デジタルプリディストーション）の机上検討では、送信波形をRU外へ出すと1送信系統あたり約15.7Gbpsが必要。圧縮済み下り4ストリームの約6.85Gbpsを上回る
+・ **Marrying Delay-Doppler Waveforms and Parallel Computing: Zak-OTFS on GPUs**
+   著者😎：Chung-Hsuan Tung, Junyao Zheng, Shachar Kons, Anton Monk, Robert Calderbank, Tingjun Chen
+   arXiv | https://arxiv.org/abs/2612.40039
+   • 12/23投稿、IEEE Wireless Communications誌の6G波形特集に採録決定（要旨等の抜粋に基づく）。高速移動に強い波形候補OTFSの受信処理を、vRANでの実時間処理の観点からOFDMと比較
+   • OFDMはシンボル単位で独立に処理でき演算密度が低い。OTFSはフレーム単位の結合処理で演算密度が高く、GPUの並列処理に向く
+   • CPU/GPUでのベンチマークをもとに、vRANへの実装指針を提示
 
 ## 🏢 企業プレスリリース（NVIDIA / T-Mobile / SoftBank）
 
@@ -22,27 +22,29 @@
 
 ## 🇯🇵 日本語メディア
 
-・ **アップリンク強化の技術最前線　AI・フィジカルAIが変えるモバイル通信**
-   メディア名📰：BUSINESS NETWORK
-   BUSINESS NETWORK | https://businessnetwork.jp/article/39060/
-   • 12/23掲載。AI-RANの直接の解説ではなく、需要側の背景記事（KDDI・ソフトバンクの具体策は会員限定部分のため未確認）
-   • ソフトバンクの上り比率は2025年度に11%。2030年度に20%、2040年度に30%へ拡大すると同社は予測
-   • 要因はAIグラスやロボット等の映像送信。大容量化、安定性向上、低遅延化が課題
+（本日の新規記事なし）
 
 ## 📰 業界・一般メディア（英語）
 
-・ **China Mobile Starts 6G Factory Trial at TCL Plant in Wuhan**
-   メディア名📰：ShiftDelete.Net
-   ShiftDelete.Net | https://shiftdelete.net/en/china-mobile-6g-factory-trial-tcl-wuhan
-   • 12/20掲載（中国CCTVの報道に基づく）。China Mobileが武漢のTCL空調工場で、産業制御・物流・デジタルツイン向けの6G技術試験を開始
-   • 基地局の信号処理ユニットに計算資源を内蔵し、クラウドに接続せずAI推論を実行
-   • 工場の既存生産網は変更せずに実施。遅延や信頼性の実測値は未公表
+・ **CIS-RAN架构与标准体系取得阶段性成果，6G通智融合迈向工程验证深水区**
+   メディア名📰：通信世界（騰訊新聞に転載、中国語記事）
+   騰訊新聞 | https://news.qq.com/rain/a/20261224A0BSO100
+   • 12/24掲載。China Mobileが主導する6G無線の重点実験室の年次会議に基づく報道。通信・計算・AIを一体化するCIS-RANの構成と標準体系づくりで「段階的成果」と説明
+   • 11月に公表済みの小型基地局試作機は、BBUに中国製AIチップを内蔵。拡張ユニットで計算資源を追加し、複数局で共有できる
+   • 標準の凍結を意味するものではなく、3GPP等の具体的な提案番号や性能値の記載はなし
 
-・ **Current 6G Trajectory is Evolutionary, According to Dell'Oro Group**
-   メディア名📰：Dell'Oro Group（調査会社の発表）
-   Dell'Oro Group | https://www.delloro.com/newsroom/6g-ran-market-forecast-2035/
-   • 12/22発表。6G RANの年間売上は2035年に300億ドル近くへ達すると予測
-   • 累計売上予測は約5%下方修正。MRSS（周波数共有）の進展と、フィジカルAIの効果に対する期待の後退を反映
-   • 6.4〜8.4GHz帯が5GのCバンドに近い役割を担うと想定。AIは6G初期からRAN構成に不可欠な要素になるとの見方
+・ **C-suite sitdown: Verizon CTO Yago Tenorio**
+   メディア名📰：SDxCentral
+   SDxCentral | https://www.sdxcentral.com/analysis/c-suite-sitdown-verizon-cto-yago-tenorio/
+   • 12/23掲載のCTOインタビュー。RAN運用を担うマルチエージェント型AIを年内に本番投入する目標。無線から始め、約6か月以内に伝送網とコア網へ広げる考え
+   • 監視役のエージェントが24時間網を見張り、専門エージェントを呼び出す構成。試作段階では5〜8時間の作業を90秒に短縮したと説明（同社の説明による値）
+   • 自動化やAIを上位に載せるには、Open RANのオープンインターフェースが不可欠との見解
 
-（RAWは2026-12-26 10:54 JST収集分で0件、12/27分の収集前に作成。掲載4件はすべてWeb検索による追加で、いずれも12/20〜12/23公開）
+・ **AI-RAN on CPUs: Samsung and Intel test the GPU case**
+   メディア名📰：NextGComm
+   NextGComm | https://www.nextgcomm.com/samsung-intel-ai-vran-cpu-ai-ran-analysis/
+   • 12/25掲載の分析記事（発表自体は既報）。Intel Xeon 6 SoCで動くSamsungのAI搭載vRANについて、商用実績と試験値を区別して検証
+   • AI機能の効果は、フィールド試験で下りスループット平均約20%増、上りカバレッジ平均69%増。ただし69%は見通し内（LOS）セルに限った値
+   • AI機能が実トラフィックで稼働する商用サイト数は非公表。マクロ局では当面CPU方式が現実的で、GPU方式は将来の伸びしろが大きいとの見方
+
+（RAWは2026-12-27 10:05 JST収集分で0件、12/28分の収集前に作成。掲載4件はすべてWeb検索による追加で、いずれも12/23〜12/25公開）
